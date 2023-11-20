@@ -10,5 +10,4 @@
 | /users/{userId}/worktimes/{id}                                           | GET       | Get Worktime        | JSON                    |                        | 404,200     |
 | /users/{userId}/worktimes/{id}                                           | PUT       | Update Worktime     | JSON                    | JSON                   | 200,400,404 |
 | /users/{userId}/worktimes/{id}                                           | DELETE    | Delete Worktime     |                         |                        | 204,404     |
-| /users/{id}/payments?from={date},limit={integer},offset={integer}        | GET       | Read Payments       | JSON                    |                        | 200,401,404 |
-| /users/payments?from={date},user={user},limit={integer},offset={integer} | GET       | Read Payments       | JSON                    |                        | 200,401     | 
+| /users/payments?from={date},user={user},limit={integer},offset={integer} | GET       | Read Payments       | JSON                    |                        | 200,401,404     | 
