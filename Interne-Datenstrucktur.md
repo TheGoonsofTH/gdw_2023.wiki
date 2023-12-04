@@ -85,7 +85,6 @@ Response
 
 ## **Delete** /users/{userId}/worktimes/{worktimeId}
 
-Response:
 
 Response
 ```json
