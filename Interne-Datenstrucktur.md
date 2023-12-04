@@ -28,8 +28,8 @@ Response
 
 ## **GET** - /shifts/{id}
 
-```json
 Response
+```json
 {
 "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
 "shifts": "13:30-21:30"
@@ -57,9 +57,8 @@ Response
 
 Response
 ```json
-{
+
 // 204 No Content
-}
 ```
 
 # Worktimes
