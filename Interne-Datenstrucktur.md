@@ -1,3 +1,67 @@
+# Shifts
+
+## **POST** - /shifts
+
+Request
+```json
+{
+"shifts": "13:30-21:30"
+}
+```
+
+Response
+```json
+{
+"id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+"shifts": "13:30-21:30"
+}
+```
+
+## **GET** - /shifts
+
+Response
+```json
+{
+"shifts": "13:30-21:30; 22:00-05:00; 05:30-13:30"
+}
+```
+
+## **GET** - /shifts/{id}
+
+```json
+Response
+{
+"id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+"shifts": "13:30-21:30"
+}
+```
+
+## **PUT** - /shifts/{id}
+
+Request
+```json
+{
+"id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+"shifts": "14:30-22:30"
+```
+
+Response
+```json
+{
+"id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+"shifts": "14:30-22:30"
+}
+```
+
+## **DELETE** - /shifts/{id}
+
+Response
+```json
+{
+// 204 No Content
+}
+```
+
 # Worktimes
 
 ## **POST** - /users/{userId}/worktimes 
