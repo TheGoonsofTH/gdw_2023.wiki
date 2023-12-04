@@ -13,12 +13,12 @@ Manager können Zeitblöcke oder Schichten erstellen
 User können sehen wie viel Sie mit Ihren Schichten  und den gegebenen Lohn Blöcken  in der Woche verdienen
 
 Name
-“TurnusTime”
-"TurnusMinder"
-"ShiftSwapHub"
-"Rotatify"
-"ScheduleSyncer"
-"ShiftEasy"
+- “TurnusTime”
+- "TurnusMinder"
+- "ShiftSwapHub"
+- "Rotatify"
+- "ScheduleSyncer"
+- "ShiftEasy"
 
 
 ## Domain Objecte
