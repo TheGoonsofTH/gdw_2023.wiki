@@ -33,3 +33,14 @@ Name
 Nice to Have
 Minimale Stunden
 Maximale Studen
+
+
+## Externe Dienste
+
+Wir brauchen einen externen Dienst der uns Feiertage zu einem bestimmten Datum liefern kann.
+Folgende Optionen haben wir uns angeschaut 
+
+- https://www.openholidaysapi.org/de/
+- https://www.api-feiertage.de/
+
+https://www.api-feiertage.de/ hat bessere Dokumentation und wir fanden es einfacher zu nutzen
