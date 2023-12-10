@@ -153,7 +153,7 @@ Response
 
 
 
-## **Delete** /users/{userId}/worktimes/{worktimeId}
+## **DELETE** /users/{userId}/worktimes/{worktimeId}
 
 
 Response
@@ -219,11 +219,6 @@ Request
 }
 ```
 ### *DELETE* /users/{id}
-Response
-```json
-// 204 No Content
-```
-### *DELETE* /users
 Response
 ```json
 // 204 No Content
