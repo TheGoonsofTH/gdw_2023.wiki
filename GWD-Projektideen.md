@@ -3,7 +3,8 @@
 
 ## Schichtplan
 
-Es gibt User
+Es gibt User.
+
 User können Arbeitszeiten als Zeitblöcke erstellen
 Es werden Feiertage in Deutschland abgefragt via https://www.api-feiertage.de/
 An Feiertagen kann man keinen Zeitblock erstellen
