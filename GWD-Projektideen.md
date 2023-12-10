@@ -1,7 +1,6 @@
-# GWD Projektideen
 
 
-## Schichtplan
+# Schichtplan
 
 Es gibt User.
 
@@ -23,7 +22,7 @@ Name
 - "ShiftEasy"
 
 
-## Domain Objecte
+# Domain Objecte
 
 - Arbeitszeiten (Zeitblöcke) -> WorkTimeController
   - id
@@ -46,7 +45,7 @@ Name
 - Maximale Studen
 
 
-## Externe Dienste
+# Externe Dienste
 
 Wir brauchen einen externen Dienst der uns Feiertage zu einem bestimmten Datum liefern kann.
 Folgende Optionen haben wir uns angeschaut 
