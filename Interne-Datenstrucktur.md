@@ -169,9 +169,11 @@ Response
 ```json
 {
   "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-  "email": "ben.pritzka@t-koeln.de"
-  "date": "<datum>"
-  "limit": 727
+  "email": "ben.pritzka@t-koeln.de",
+  "role": "basic",
+  "date": "<datum>",
+  "total": "1337",
+  "limit": 727,
   "offset": 42
 }
 ```
@@ -187,7 +189,8 @@ Response
 ```json
 {
   "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-  "email": "ben.pritzka@th-koeln.de"
+  "email": "ben.pritzka@th-koeln.de",
+  "role": "basic"
 }
 ```
 ## *GET* /users
@@ -196,11 +199,13 @@ Response
 [
   {
     "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-    "email": "ben.pritzka@th-koeln.de"
+    "email": "ben.pritzka@th-koeln.de",
+    "role": "basic"
   },
   {
     "id": "b9e2a4c8-315e-4d4f-a267-8cd731413582",
-    "email": "robin.schlegel@th-koeln.de"
+    "email": "robin.schlegel@th-koeln.de",
+    "role": "manager"
   }
 ]
 ```
@@ -209,7 +214,8 @@ Response
 ```json
 {
   "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-  "email": "ben.pritzka@th-koeln.de"
+  "email": "ben.pritzka@th-koeln.de",
+  "role": "basic"
 }
 ```
 
