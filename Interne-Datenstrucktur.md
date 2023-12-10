@@ -91,7 +91,7 @@ Response
 // 204 No Content
 ```
 
-# users
+# users + payments
 ## *GET* /users/payments?from={date},user={user},limit={integer},offset={integer}
 Response
 ```json
