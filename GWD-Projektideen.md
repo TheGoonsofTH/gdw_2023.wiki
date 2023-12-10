@@ -26,9 +26,20 @@ Name
 ## Domain Objecte
 
 - Arbeitszeiten (Zeitblöcke) -> WorkTimeController
+  - id
+  - start_time
+  - end_time
+  - user
 - Lohn Böcke (Zeitblöcke) -> ShiftController
-- Feiertage (Tage) -> ShiftController
+  - id
+  - start_time
+  - end_time
 - Payment -> PaymentController
+  - id
+  - user
+  - Datum
+  - Betrag
+- Feiertage (Tage) -> ShiftController
 
 Nice to Have
 Minimale Stunden
