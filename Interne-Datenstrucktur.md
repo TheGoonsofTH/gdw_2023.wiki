@@ -1,5 +1,6 @@
 # Shifts
 ## **POST** - /shifts
+Create
 Request
 ```json
 {
@@ -34,6 +35,7 @@ Response
 
 ```
 ## **GET** - /shifts/{id}
+Read one
 Response
 ```json
 {
@@ -43,13 +45,13 @@ Response
 }
 ```
 ## **PUT** - /shifts/{id}
-
+Update one
 Request
 ```json
 {
 "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
 "start_time": "2023-01-01T09:08:00",
-  "end_time": "2023-01-01T18:08:00"
+"end_time": "2023-01-01T18:08:00"
 }
 ```
 Response
@@ -57,11 +59,11 @@ Response
 {
 "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
 "start_time": "2023-01-01T09:08:00",
-  "end_time": "2023-01-01T18:08:00"
+"end_time": "2023-01-01T18:08:00"
 }
 ```
 ## **DELETE** - /shifts/{id}
-
+Delete one
 Response
 ```json
 
