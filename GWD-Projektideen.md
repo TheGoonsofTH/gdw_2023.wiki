@@ -23,10 +23,10 @@ Name
 
 ## Domain Objecte
 
-Arbeitszeiten (Zeitblöcke) -> WorkTimeController
-Lohn Böcke (Zeitblöcke) -> ShiftController
-Feiertage (Tage) -> ShiftController
-Payment -> PaymentController
+- Arbeitszeiten (Zeitblöcke) -> WorkTimeController
+- Lohn Böcke (Zeitblöcke) -> ShiftController
+- Feiertage (Tage) -> ShiftController
+- Payment -> PaymentController
 
 Nice to Have
 Minimale Stunden
