@@ -175,7 +175,7 @@ Response
   "total": 1337,
   "limit": 727,
   "offset": 42
-  "payout": 39.99
+  "payout": 69.99
 }
 ```
 
