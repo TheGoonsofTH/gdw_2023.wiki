@@ -1,5 +1,10 @@
-| Aufgabe                | Verantwortlich | Interne Datenstrucktur in % | Rest API Design in % | 
-| ---------------------- | -------------- | --------------------------- | -------------------- |
-| User+Payment Ressource | Ben            | 100                         | 100                  |
-| Shift Ressource        | Robin          | 100                         | 100                  |
-| Worktime Ressource     | Marc           | 100                         | 100                  |
+| Aufgabe                      | Ben | Robin | Marc |
+| ---------------------------- | --- | ----- | ---- |
+| User+Payment Ressource (IDS) | 100 | 0     | 0    |
+| Shift Ressource (IDS)        | 0   | 100   | 0    |
+| Worktime Ressource (IDS)     | 0   | 0     | 100  |
+| User+Payment Ressource (IDS) | 100 | 0     | 0    |
+| Shift Ressource(IDS)         | 0   | 100   | 0    |
+| Worktime Ressource  (IDS)    | 0   | 0     | 100  |
+| Readme                       | 0   | 0     | 100  |
+| Projektidee                 | 33  | 33    | 33   | 
