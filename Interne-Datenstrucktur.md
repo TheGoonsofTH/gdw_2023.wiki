@@ -218,7 +218,7 @@ Request
    "email": "ben.pritzka@th-koeln.de"
 }
 ```
-### *DELETE* /users/{id}
+## *DELETE* /users/{id}
 Response
 ```json
 // 204 No Content
