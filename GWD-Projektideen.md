@@ -41,9 +41,9 @@ Name
   - Betrag
 - Feiertage (Tage) -> ShiftController
 
-Nice to Have
-Minimale Stunden
-Maximale Studen
+### Nice to Have
+- Minimale Stunden
+- Maximale Studen
 
 
 ## Externe Dienste
