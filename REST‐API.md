@@ -16,4 +16,3 @@
 | /users/{id}                                                              | GET       | Get user            | JSON                    |                        | 200,401,404     |
 | /users/{id}                                                              | PUT       | Update user         |                         | JSON                   | 204,401         |
 | /users/{id}                                                              | DELETE    | Delete user         |                         |                        | 204,401         |
-| /users                                                                   | DELETE    | Delete all users    |                         |                        | 204,401         | 
