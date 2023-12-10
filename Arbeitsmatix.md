@@ -1,5 +1,5 @@
-| Aufgabe                | Verantwortlich | Interne Datenstrucktur |
+| Aufgabe                | Verantwortlich | Interne Datenstrucktur in % |
 | ---------------------- | -------------- | ---------------------- |
-| User+Payment Ressource | Ben            | x                      |
-| Shift Ressource        | Robin          | x                      |
-| Worktime Ressource     | Marc           | ☑️                 |
+| User+Payment Ressource | Ben            | 100                      |
+| Shift Ressource        | Robin          | 100                      |
+| Worktime Ressource     | Marc           | 100                 |
