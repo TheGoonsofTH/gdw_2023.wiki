@@ -1,234 +1,209 @@
-# Shifts
-## **POST** - /shifts
-Create
-Request
+## Festangestellte
+
+
+### Create Employee 
+- **POST**  /employees
+
+**Request:** 
+
 ```json
 {
-"start_time": "2023-01-01T09:00:00",
-  "end_time": "2023-01-01T18:00:00"
+  "lohn": 4000,
+  "stunden": 40,
+  "name": "Max Musterman",
+  "job": "javascript dev"
 }
 ```
-Response
+
+
+
+**Response:** 
+
 ```json
 {
-"id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-"start_time": "2023-01-01T09:00:00",
- "end_time": "2023-01-01T18:00:00"
+  "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+  "lohn": 4000,
+  "stunden": 40,
+  "name": "Max Musterman",
+  "job": "javascript dev"
 }
 ```
-## **GET** - /shifts
-Read all
-Response
+
+
+### Read All Employees 
+- **GET**  /employees
+
+**Response:** 
+
+```json
+[
+   {
+      "id":"a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+      "lohn":4000,
+      "stunden":40,
+      "name":"Max Musterman",
+      "job":"javascript dev"
+   },
+   {
+      "id":"b9e2a4c8-315e-4d4f-a267-8cd731413582",
+      "lohn":3500,
+      "stunden":35,
+      "name":"Maria Musterfrau",
+      "job":"python dev"
+   }
+]
+```
+
+
+### Read Employee by ID 
+- **GET**  /employees/{id}
+
+**Response:** 
+
+```json
+{
+  "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+  "lohn": 4000,
+  "stunden": 40,
+  "name": "Max Musterman",
+  "job": "javascript dev"
+}
+```
+
+
+### Update Employee by ID 
+- **PUT**  /employees/{id}
+
+**Request:** 
+
+```json
+{
+  "lohn": 4500,
+  "stunden": 45,
+  "name": "Maxine Mustergirl",
+  "job": "senior javascript dev"
+}
+```
+
+
+
+**Response:** 
+
+```json
+{
+  "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+  "lohn": 4500,
+  "stunden": 45,
+  "name": "Maxine Mustergirl",
+  "job": "senior javascript dev"
+}
+```
+
+
+### Delete Employee by ID 
+- **DELETE**  /employees/{id}
+
+**Response:** 
+
+```json
+// No content
+```
+
+
+
+## Projekt
+
+### Create Project 
+- **POST**  /projects
+
+**Request:** 
+
+```json
+{
+  "estimated_hours": 200,
+  "budget": 22000.0
+}
+```
+
+
+
+**Response:** 
+
+```json
+{
+  "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+  "estimated_hours": 200,
+  "budget": 22000.0
+}
+```
+
+
+### Read All Projects 
+- **GET**  /projects
+
+**Response:** 
+
 ```json
 [
   {
     "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-    "start_time": "2023-01-01T08:00:00",
-    "end_time": "2023-01-01T17:00:00"
+    "estimated_hours": 200,
+    "budget": 22000.0
   },
   {
     "id": "b9e2a4c8-315e-4d4f-a267-8cd731413582",
-    "start_time": "2023-01-02T09:30:00",
-    "end_time": "2023-01-02T18:30:00"
-  }
-]
-
-```
-## **GET** - /shifts/{id}
-Read one
-Response
-```json
-{
-"id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-"start_time": "2023-01-01T09:00:00",
-"end_time": "2023-01-01T18:00:00"
-}
-```
-## **PUT** - /shifts/{id}
-Update one
-Request
-```json
-{
-"id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-"start_time": "2023-01-01T09:08:00",
-"end_time": "2023-01-01T18:08:00"
-}
-```
-Response
-```json
-{
-"id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-"start_time": "2023-01-01T09:08:00",
-"end_time": "2023-01-01T18:08:00"
-}
-```
-## **DELETE** - /shifts/{id}
-Delete one
-Response
-```json
-
-// 204 No Content
-```
-
-# Worktimes
-
-## **POST** - /users/{userId}/worktimes 
-Create
-
-Request
-```json
-{
-  "start_time": "2023-01-01T09:00:00",
-  "end_time": "2023-01-01T18:00:00"
-}
-
-```
-
-Response
-```json
-{
-  "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-  "start_time": "2023-01-01T09:00:00",
-  "end_time": "2023-01-01T18:00:00"
-}
-
-```
-
-
-
-## **GET** users/{userId}/worktimes
-Read all
-Response
-```json
-[
-  {
-    "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-    "start_time": "2023-01-01T08:00:00",
-    "end_time": "2023-01-01T17:00:00"
-  },
-  {
-    "id": "b9e2a4c8-315e-4d4f-a267-8cd731413582",
-    "start_time": "2023-01-02T09:30:00",
-    "end_time": "2023-01-02T18:30:00"
-  }
-]
-
-
-```
-
-## **GET** /users/{userId}/worktimes/{worktimeId}
-Read one
-
-Response
-```json
-{
-  "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-  "start_time": "2023-01-01T09:00:00",
-  "end_time": "2023-01-01T18:00:00"
-}
-
-```
-
-
-
-## **PUT** /users/{userId}/worktimes/{worktimeId} 
-Update one
-
-Request
-```json
-{
-  "start_time": "2023-01-01T09:00:00",
-  "end_time": "2023-01-01T18:00:00"
-}
-
-```
-
-Response
-```json
-{
-  "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-  "start_time": "2023-01-01T09:00:00",
-  "end_time": "2023-01-01T18:00:00"
-}
-
-```
-
-
-
-## **DELETE** /users/{userId}/worktimes/{worktimeId}
-
-
-Response
-```json
-// 204 No Content
-```
-
-# users + payments
-## *GET* /users/payments?from={date},user={user},limit={integer},offset={integer}
-Response
-```json
-{
-  "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-  "email": "ben.pritzka@t-koeln.de",
-  "role": "basic",
-  "date": "<datum>",
-  "total": 1337,
-  "limit": 727,
-  "offset": 42
-  "payout": 69.99
-}
-```
-
-## *Post* /users
-Request
-```json
-{
-  "email": "ben.pritzka@th-koeln.de"
-}
-```
-Response
-```json
-{
-  "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-  "email": "ben.pritzka@th-koeln.de",
-  "role": "basic"
-}
-```
-## *GET* /users
-Response
-```json
-[
-  {
-    "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-    "email": "ben.pritzka@th-koeln.de",
-    "role": "basic"
-  },
-  {
-    "id": "b9e2a4c8-315e-4d4f-a267-8cd731413582",
-    "email": "robin.schlegel@th-koeln.de",
-    "role": "manager"
+    "estimated_hours": 150,
+    "budget": 18000.0
   }
 ]
 ```
-## *GET* /users/{id}
-Response
+
+
+### Read Project by ID 
+- **GET**  /projects/{id}
+
+**Response:** 
+
 ```json
 {
   "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-  "email": "ben.pritzka@th-koeln.de",
-  "role": "basic"
+  "estimated_hours": 200,
+  "budget": 22000.0
 }
 ```
 
-## *PUT* /users/{id}
-Request
+
+### Update Project by ID 
+- **PUT**  /projects/{id}
+
+**Request:** 
+
 ```json
 {
-   "email": "ben.pritzka@th-koeln.de"
+  "estimated_hours": 250,
+  "budget": 25000.0
 }
 ```
-## *DELETE* /users/{id}
-Response
+
+
+
+**Response:** 
+
 ```json
-// 204 No Content
+{
+  "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+  "estimated_hours": 250,
+  "budget": 25000.0
+}
 ```
+
+
+### Delete Project by ID 
+- **DELETE**  /projects/{id}
+
+**Response:** 
+
+```json
+// No content
+```
+
