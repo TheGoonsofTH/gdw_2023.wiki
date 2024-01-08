@@ -114,6 +114,7 @@
 
 ## Projekt
 
+
 ### Create Project 
 - **POST**  /projects
 
@@ -161,6 +162,7 @@
     "estimated_hours": 150,
     "budget": 18000.0,
     "start_date":"28.01.2023",
+    "end_date":"01.06.2023
     "status":"running"
   }
 ]
@@ -206,6 +208,7 @@
   "estimated_hours": 250,
   "budget": 25000.0
   "start_date":"28.01.2023"
+  "status":"created"
 }
 ```
 
@@ -235,6 +238,7 @@
   "used_budget": 25000.0
   "estimated_end_date":"29.05.2023"
   "start_date":"28.01.2023",
+  "end_date":"01.06.2023,
   "employees":[
 	   {
 	      "id":"a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
@@ -283,6 +287,7 @@
   "used_budget": 25000.0
   "estimated_end_date":"29.05.2023"
   "start_date":"28.01.2023",
+  "end_date":"01.06.2023
   "employees":[
 	   {
 	      "id":"a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
@@ -323,8 +328,9 @@
 ```json
 {
   "projekt": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
-  "used_budget": 25000.0
+  "used_budget": 2000.0
   "estimated_end_date":"29.05.2023"
   "start_date":"28.01.2023",
+  "end_date":"01.06.2023
 }
 ```
