@@ -31,7 +31,7 @@
 
 
 ### Read All Employees 
-- **GET**  /employees
+- **GET**  /employees?start_date={date}&end_date={date}
 
 **Response:** 
 
@@ -53,6 +53,7 @@
    }
 ]
 ```
+
 
 
 ### Read Employee by ID 
@@ -135,7 +136,8 @@
   "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
   "estimated_hours": 200,
   "budget": 22000.0,
-  "start_date":"28.01.2023"
+  "start_date":"28.01.2023",
+  "status":"created"
 }
 ```
 
@@ -151,13 +153,15 @@
     "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
     "estimated_hours": 200,
     "budget": 22000.0
-    "start_date":"28.01.2023"
+    "start_date":"28.01.2023",
+    "status":"created"
   },
   {
     "id": "b9e2a4c8-315e-4d4f-a267-8cd731413582",
     "estimated_hours": 150,
     "budget": 18000.0,
-    "start_date":"28.01.2023"
+    "start_date":"28.01.2023",
+    "status":"running"
   }
 ]
 ```
@@ -173,7 +177,8 @@
   "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
   "estimated_hours": 200,
   "budget": 22000.0
-  "start_date":"28.01.2023"
+  "start_date":"28.01.2023",
+  "status":"created"
 }
 ```
 
