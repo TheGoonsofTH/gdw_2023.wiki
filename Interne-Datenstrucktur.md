@@ -121,7 +121,8 @@
 ```json
 {
   "estimated_hours": 200,
-  "budget": 22000.0
+  "budget": 22000.0,
+  "start_date":"28.01.2023"
 }
 ```
 
@@ -133,7 +134,8 @@
 {
   "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
   "estimated_hours": 200,
-  "budget": 22000.0
+  "budget": 22000.0,
+  "start_date":"28.01.2023"
 }
 ```
 
@@ -149,11 +151,13 @@
     "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
     "estimated_hours": 200,
     "budget": 22000.0
+    "start_date":"28.01.2023"
   },
   {
     "id": "b9e2a4c8-315e-4d4f-a267-8cd731413582",
     "estimated_hours": 150,
-    "budget": 18000.0
+    "budget": 18000.0,
+    "start_date":"28.01.2023"
   }
 ]
 ```
@@ -169,6 +173,7 @@
   "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
   "estimated_hours": 200,
   "budget": 22000.0
+  "start_date":"28.01.2023"
 }
 ```
 
@@ -182,6 +187,7 @@
 {
   "estimated_hours": 250,
   "budget": 25000.0
+  "start_date":"28.01.2023"
 }
 ```
 
@@ -194,6 +200,7 @@
   "id": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
   "estimated_hours": 250,
   "budget": 25000.0
+  "start_date":"28.01.2023"
 }
 ```
 
@@ -207,3 +214,112 @@
 // No content
 ```
 
+
+
+## Distribution
+
+### Generate Distribution 
+- GET  /projects/{id}/distribution/generate?goal={cheap,quality}
+
+
+**Response:** 
+
+```json
+{
+  "projekt": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+  "used_budget": 25000.0
+  "estimated_end_date":"29.05.2023
+  "start_date":"28.01.2023",
+  "employees":[
+	   {
+	      "id":"a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+	      "lohn":4000,
+	      "stunden":40,
+	      "name":"Max Musterman",
+	      "job":"javascript dev"
+	   },
+	   {
+	      "id":"b9e2a4c8-315e-4d4f-a267-8cd731413582",
+	      "lohn":3500,
+	      "stunden":35,
+	      "name":"Maria Musterfrau",
+	      "job":"python dev"
+	   }
+	],
+  "freelancer":[
+	   {
+	      "id":"a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+	      "lohn":4000,
+	      "stunden":40,
+	      "name":"Max Musterman",
+	      "job":"javascript dev"
+	   },
+	   {
+	      "id":"b9e2a4c8-315e-4d4f-a267-8cd731413582",
+	      "lohn":3500,
+	      "stunden":35,
+	      "name":"Maria Musterfrau",
+	      "job":"python dev"
+	   }
+	]
+}
+```
+
+
+### Start with Distribution 
+- POST  /projects/{id}/start
+
+
+**Request:** 
+
+```json
+{
+  "projekt": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+  "used_budget": 25000.0
+  "estimated_end_date":"29.05.2023
+  "start_date":"28.01.2023",
+  "employees":[
+	   {
+	      "id":"a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+	      "lohn":4000,
+	      "stunden":40,
+	      "name":"Max Musterman",
+	      "job":"javascript dev"
+	   },
+	   {
+	      "id":"b9e2a4c8-315e-4d4f-a267-8cd731413582",
+	      "lohn":3500,
+	      "stunden":35,
+	      "name":"Maria Musterfrau",
+	      "job":"python dev"
+	   }
+	],
+  "freelancer":[
+	   {
+	      "id":"a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+	      "lohn":4000,
+	      "stunden":40,
+	      "name":"Max Musterman",
+	      "job":"javascript dev"
+	   },
+	   {
+	      "id":"b9e2a4c8-315e-4d4f-a267-8cd731413582",
+	      "lohn":3500,
+	      "stunden":35,
+	      "name":"Maria Musterfrau",
+	      "job":"python dev"
+	   }
+	]
+}
+```
+
+**Response:** 
+
+```json
+{
+  "projekt": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
+  "used_budget": 25000.0
+  "estimated_end_date":"29.05.2023
+  "start_date":"28.01.2023",
+}
+```
