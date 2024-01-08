@@ -219,7 +219,7 @@
 ## Distribution
 
 ### Generate Distribution 
-- GET  /projects/{id}/distribution/generate?goal={cheap,quality}
+- GET  /projects/{id}/distribution/generate?goal={cheap,fast}
 
 
 **Response:** 
@@ -228,7 +228,7 @@
 {
   "projekt": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
   "used_budget": 25000.0
-  "estimated_end_date":"29.05.2023
+  "estimated_end_date":"29.05.2023"
   "start_date":"28.01.2023",
   "employees":[
 	   {
@@ -276,7 +276,7 @@
 {
   "projekt": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
   "used_budget": 25000.0
-  "estimated_end_date":"29.05.2023
+  "estimated_end_date":"29.05.2023"
   "start_date":"28.01.2023",
   "employees":[
 	   {
@@ -319,7 +319,7 @@
 {
   "projekt": "a3d8f7b0-62c3-4ec1-8317-4687d8e937be",
   "used_budget": 25000.0
-  "estimated_end_date":"29.05.2023
+  "estimated_end_date":"29.05.2023"
   "start_date":"28.01.2023",
 }
 ```
