@@ -16,3 +16,13 @@
   + Ben
 + Interne Datenstrucktur
   + Marc
+
+----
+
++ Generieren der Distribution
+  + Marc
++ CRUD Employee + fake freeelancer + Jobs
+ + Robin
++ CRUD Projekte + Running Employess(start_date & end_end)[internal]
+ + Ben
+
