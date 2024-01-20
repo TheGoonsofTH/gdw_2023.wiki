@@ -2,16 +2,12 @@
 
 # Schichtplan
 
-Es gibt User.
+Robin ist Manager in einem Unternehmen für Softwareentwicklung. Das Unternehmen nimmt Aufträge von außen an und hat deswegen oft unterschiedlich viel Arbeit, weshalb es, um flexibel zu bleiben, viele Freelancer anstellt, die oft nur an einem Projekt arbeiten. Robin hat oft Probleme das Budget, welches dem Unternehmen für jedes Projekt zur Verfügung steht, gut einzuteilen, da neben den Festangestellten, welche ein festes Einkommen haben, die Freelancer alle nur für einen bestimmten Zeitraum arbeiten, nicht alle Vollzeit arbeiten, sondern alle unterschiedliche Arbeitszeiten haben. 
 
-User können Arbeitszeiten als Zeitblöcke erstellen
-Es werden Feiertage in Deutschland abgefragt via https://www.api-feiertage.de/
-An Feiertagen kann man keinen Zeitblock erstellen
-Es gibt Manager.
+Unsere App erlaubt die automatische Einteilung von Festangestellten und Freelancern für jedes Projekt.
+Der Kunde beauftragt das Unternehmen mit einem Projekt und gibt diesem ein Budget dafür. Das System kann nun die Festangestellten auf die offenstehenden Projekten einteilen und den Rest mit Freelancern auffüllen, anhand des geschätzten Zeitaufwandes, dem Budget, ob es eine Frist gibt und wie viel Gewinn das Unternehmen damit generieren will. Für die Einteilung kann Robin mehrere Parameter angeben, zB. wie schnell oder profitabel das Projekt sein soll. Zudem haben alle Angestellten alle eine Jobbeschreibung, welche beeinflusst, wie schnell sie arbeiten können.
 
-Manager können Zeitblöcke oder Schichten erstellen
- Lohn Blöcke haben einen Studenlohn
-User können sehen wie viel Sie mit Ihren Schichten  und den gegebenen Lohn Blöcken  in der Woche verdienen
+Externe Dieste: Wir werden für die Freelancer eine Fake API verwenden, da die echten Dienste kostenpflichtig sind. 
 
 Name
 - “TurnusTime”
