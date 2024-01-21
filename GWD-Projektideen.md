@@ -1,6 +1,6 @@
 
 
-# Schichtplan
+# Workforce Einteilung
 
 Robin ist Manager in einem Unternehmen für Softwareentwicklung. Das Unternehmen nimmt Aufträge von außen an und hat deswegen oft unterschiedlich viel Arbeit, weshalb es, um flexibel zu bleiben, viele Freelancer anstellt, die oft nur an einem Projekt arbeiten. Robin hat oft Probleme das Budget, welches dem Unternehmen für jedes Projekt zur Verfügung steht, gut einzuteilen, da neben den Festangestellten, welche ein festes Einkommen haben, die Freelancer alle nur für einen bestimmten Zeitraum arbeiten, nicht alle Vollzeit arbeiten, sondern alle unterschiedliche Arbeitszeiten haben. 
 
@@ -8,11 +8,6 @@ Unsere App erlaubt die automatische Einteilung von Festangestellten und Freelanc
 Der Kunde beauftragt das Unternehmen mit einem Projekt und gibt diesem ein Budget und ein gewünschtes Zieldatum dafür an. Das System kann nun die Festangestellten auf die offenstehenden Projekten einteilen und den Rest mit Freelancern auffüllen, anhand des geschätzten Zeitaufwandes, dem Budget und der verfügbaren Festangestellten. Bei der Einteilung wird versucht möglichst das Project mit In-House Resources zu erfüllen.
 
 Name
-- “TurnusTime”
-- "TurnusMinder"
-- "ShiftSwapHub"
-- "Rotatify"
-- "ScheduleSyncer"
 - "ShiftEasy"
 
 
