@@ -14,3 +14,5 @@
 | /generate/{id}  | POST      | Generate Distribution with internal data | JSON                    | JSON                   | 200,400,404,502 | 
 
 Alle Endpunkte können zusätzlich auch noch Status 500 bei internen Fehlern haben 
+
+https://editor.swagger.io/?https://raw.githubusercontent.com/TheGoonsofTH/gdw_2023/main/spec.yml
