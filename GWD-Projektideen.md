@@ -16,23 +16,7 @@ Name
 - "ShiftEasy"
 
 
-# Domain Objecte
 
-- Arbeitszeiten (Zeitblöcke) -> WorkTimeController
-  - id
-  - start_time
-  - end_time
-  - user
-- Lohn Böcke (Zeitblöcke) -> ShiftController
-  - id
-  - start_time
-  - end_time
-- Payment -> PaymentController
-  - id
-  - user
-  - Datum
-  - Betrag
-- Feiertage (Tage) -> ShiftController
 
 
 # Externe Dienste
@@ -40,9 +24,11 @@ Name
 Wir werden für die Freelancer eine Fake API verwenden, da die echten Dienste kostenpflichtig sind.
 
 Wir brauchen einen externen Dienst der uns Feiertage zu einem bestimmten Datum liefern kann.
-Folgende Optionen haben wir uns angeschaut 
+Folgende Optionen haben wir uns angeschaut.
+Außerdem brauchen wir eine Liste von verfügbaren Freelancern.
+Wir haben da leider keine kostenfreie API gefunden deswegen haben wir es mit einer Mock API, die wir erstellt haben simuliert. 
 
 - https://www.openholidaysapi.org/de/
 - https://www.api-feiertage.de/
-
+- https://cool-sheep-35.deno.dev/api/freelancer fake API für freelancer
 https://www.api-feiertage.de/ hat bessere Dokumentation und wir fanden es einfacher zu nutzen
