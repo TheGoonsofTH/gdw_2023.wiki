@@ -1,18 +1,15 @@
-| Ressource                                                                | HTTP-Verb | Semantik            | Content-Type (Response) | Content-Type (Request) | Statuscode      |
-| ------------------------------------------------------------------------ | --------- | ------------------- | ----------------------- | ---------------------- | --------------- |
-| /shifts                                                                  | POST      | Create new Shift    | JSON                    | JSON                   | 201,400,401     |
-| /shifts                                                                  | GET       | Read all Shifts     | JSON                    |                        | 200,401         |
-| /shifts/{id}                                                             | GET       | Get Shift           | JSON                    |                        | 200,401,404     |
-| /shifts/{id}                                                              | PUT       | Update Shift        | JSON                    | JSON                   | 200,400,401,409 |
-| /shifts/{id}                                                              | DELETE    | Delete Shift        |                         |                        | 204,401,404     |
-| /users/{userId}/worktimes                                                | POST      | Create new Worktime | JSON                    | JSON                   | 201,400,404     |
-| /users/{userId}/worktimes                                                | GET       | Read all Worktimes  | JSON                    |                        | 200,404         |
-| /users/{userId}/worktimes/{id}                                           | GET       | Get Worktime        | JSON                    |                        | 200,404         |
-| /users/{userId}/worktimes/{id}                                           | PUT       | Update Worktime     | JSON                    | JSON                   | 200,400,404     |
-| /users/{userId}/worktimes/{id}                                           | DELETE    | Delete Worktime     |                         |                        | 204,404         |
-| /users/payments?from={date},user={user},limit={integer},offset={integer} | GET       | Read Payments       | JSON                    |                        | 200,401,404     |
-| /users                                                                   | POST      | Create user         | JSON                    | JSON                   | 201,400,401     |
-| /users                                                                   | GET       | Read all users      | JSON                    |                        | 200,401         |
-| /users/{id}                                                              | GET       | Get user            | JSON                    |                        | 200,401,404     |
-| /users/{id}                                                              | PUT       | Update user         |                         | JSON                   | 204,401         |
-| /users/{id}                                                              | DELETE    | Delete user         |                         |                        | 204,401         |
+| Ressource                                                                | HTTP-Verb | Semantik               | Content-Type (Response) | Content-Type (Request) | Statuscode      |
+| ------------------------------------------------------------------------ | --------- | ----------------------- | ----------------------- | ---------------------- | --------------- |
+| /employees                                                               | POST      | Create new Employee     | JSON                    | JSON                   | 201,400,401     |
+| /employees                                                               | GET       | Read all Employees      | JSON                    |                        | 200,401         |
+| /employees/{id}                                                          | GET       | Read Employee by ID     | JSON                    |                        | 200,401,404     |
+| /employees/{id}                                                          | PUT       | Update Employee by ID   | JSON                    | JSON                   | 200,400,401,409 |
+| /employees/{id}                                                          | DELETE    | Delete Employee by ID   |                         |                        | 204,401,404     |
+| /projects                                                                | POST      | Create new Project      | JSON                    | JSON                   | 201,400,404     |
+| /projects                                                                | GET       | Read all Projects       | JSON                    |                        | 200,404         |
+| /projects                                                                | GET       | Read Project by ID      | JSON                    |                        | 200,404         |
+| /projects                                                                | PUT       | Update Project by ID    | JSON                    | JSON                   | 200,400,404     |
+| /projects                                                                | DELETE    | Delete Project by ID    |                         |                        | 204,404         |
+| /projects/{id}/distribution/generate?goal=(cheap,fast)                   | GET       | Generate Distribution   | JSON                    |                        | 200,401,404     |
+| /projects/{id}/start                                                     | POST      | Start with Distribution | JSON                    | JSON                   | 201,400,401     |
+
