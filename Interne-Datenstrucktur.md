@@ -31,7 +31,7 @@
 
 
 ### Read All Employees 
-- **GET**  /employees?start_date={date}&end_date={date}
+- **GET**  /employees
 
 **Response:** 
 
