@@ -1,7 +1,7 @@
 | Aufgabe                             | Ben | Robin | Marc |
 | ----------------------------------- | --- | ----- | ---- |
 | Employee Ressource                  | 0   | 100   | 0    |
-| Project Resource                    | 0   | 100   | 0    |
+| Project Resource                    | 100   | 0   | 0    |
 | Verteilung Ressource und Generation | 0   | 0     | 100  |
 | Mock Freelancer API                 | 0   | 10    | 90   |
 | Domain Model                        | 0   | 100   | 0    |
