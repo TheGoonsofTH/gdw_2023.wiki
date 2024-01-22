@@ -7,8 +7,10 @@
 Als Input bekommt der Algorithmus das relevante Project und das gewünschte Ziel-datum.
 
 Der Algorithmus arbeitet bis eine Abbruchbedingung erreicht ist.
+
 Abbruchbedingung **Erfolg** :
 + Es wurde für das Ziel-datum eine Verteilung von Festangestellten und Freelancer generiert.
+
 Abbruchbedingung **Fehler** :
 + Es ist nicht genug Budget für das Ziel-datum
 + Es gibt nicht genug Freelancer um das Ziel-datum zu erreichen
