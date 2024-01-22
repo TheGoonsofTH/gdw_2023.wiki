@@ -26,4 +26,5 @@ Wir haben da leider keine kostenfreie API gefunden deswegen haben wir es mit ein
 - https://www.openholidaysapi.org/de/
 - https://www.api-feiertage.de/
 - https://cool-sheep-35.deno.dev/api/freelancer fake API für freelancer
+
 https://www.api-feiertage.de/ hat bessere Dokumentation und wir fanden es einfacher zu nutzen
